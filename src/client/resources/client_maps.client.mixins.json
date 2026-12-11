@@ -5,7 +5,8 @@
 	"client": [
       	"MapMixin",
 		"MapUpdateMixin",
-		"MapStateMethodInjector"
+		"MapStateMethodInjector",
+		"DebugEntriesMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

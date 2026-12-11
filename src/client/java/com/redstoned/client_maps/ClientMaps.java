@@ -21,7 +21,7 @@ import net.fabricmc.api.ClientModInitializer;
 public class ClientMaps implements ClientModInitializer {
 	public static final Logger LOGGER = LoggerFactory.getLogger("client_maps");
 	public static Minecraft client;
-    public static String VERSION;
+    public static String VERSION = FabricLoader.getInstance().getModContainer("client_maps").map(m -> m.getMetadata().getVersion().getFriendlyString()).orElse("?");
     public static boolean disabled = false;
 
     // Pending loads of map data from disk
@@ -33,9 +33,7 @@ public class ClientMaps implements ClientModInitializer {
 
 	@Override
 	public void onInitializeClient() {
-        DebugScreenEntries.register(ClientMapsDebugEntry.ENTRY_ID, new ClientMapsDebugEntry());
         client = Minecraft.getInstance();
-        VERSION = FabricLoader.getInstance().getModContainer("client_maps").map(m -> m.getMetadata().getVersion().getFriendlyString()).orElse("");
 
         ClientPlayConnectionEvents.JOIN.register((_, _, _) -> {
             pending.clear();
