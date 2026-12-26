@@ -10,8 +10,8 @@
 	],
 	"contact": {
 		"homepage": "https://redstoned.dev",
-		"sources": "https://github.com/red-stoned/client_maps",
-		"issues": "https://github.com/red-stoned/client_maps/issues"
+		"sources": "https://github.com/redstoned/client_maps",
+		"issues": "https://github.com/redstoned/client_maps/issues"
 	},
 	"license": "MIT",
 	"icon": "assets/client_maps/icon.png",
